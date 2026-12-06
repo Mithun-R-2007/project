@@ -1,0 +1,42 @@
+2026-11-30T01:00:00.000Z INFO  [export] nightly orders export started for 2026-11-29 (source table has 3000 rows)
+2026-11-30T01:01:00.000Z INFO  [export] page_size=50 finished pages=56 rows_exported=2763
+2026-11-30T01:01:00.000Z ERROR [reconcile] page_size=50 export has 2763 rows but orders table has 3000 (missing 237, 7.9%)
+2026-11-30T01:01:00.000Z WARN  [reconcile] page_size=50 first missing orders: id=2287@1795960801 id=2288@1795960801 id=2289@1795960801
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=1 rows=100 first_created_at=1795910412 last_created_at=1795914497
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=2 rows=100 first_created_at=1795914504 last_created_at=1795918106
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=3 rows=100 first_created_at=1795918115 last_created_at=1795921932
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=4 rows=100 first_created_at=1795921949 last_created_at=1795925010
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=5 rows=100 first_created_at=1795925085 last_created_at=1795928383
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=6 rows=100 first_created_at=1795928418 last_created_at=1795932795
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=7 rows=100 first_created_at=1795932876 last_created_at=1795936996
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=8 rows=100 first_created_at=1795936998 last_created_at=1795941129
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=9 rows=100 first_created_at=1795941171 last_created_at=1795944322
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=10 rows=100 first_created_at=1795944359 last_created_at=1795948342
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=11 rows=100 first_created_at=1795948445 last_created_at=1795951932
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=12 rows=100 first_created_at=1795951938 last_created_at=1795956003
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=13 rows=100 first_created_at=1795956045 last_created_at=1795959948
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=14 rows=100 first_created_at=1795959956 last_created_at=1795960802
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=15 rows=100 first_created_at=1795960803 last_created_at=1795960806
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=16 rows=100 first_created_at=1795960807 last_created_at=1795960810
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=17 rows=100 first_created_at=1795960811 last_created_at=1795960814
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=18 rows=100 first_created_at=1795960815 last_created_at=1795960818
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=19 rows=100 first_created_at=1795960819 last_created_at=1795963668
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=20 rows=100 first_created_at=1795963780 last_created_at=1795967198
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=21 rows=100 first_created_at=1795967211 last_created_at=1795971465
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=22 rows=100 first_created_at=1795971498 last_created_at=1795971600
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=23 rows=100 first_created_at=1795971666 last_created_at=1795975703
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=24 rows=100 first_created_at=1795975750 last_created_at=1795980222
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=25 rows=100 first_created_at=1795980236 last_created_at=1795984062
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=26 rows=100 first_created_at=1795984091 last_created_at=1795987293
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=27 rows=100 first_created_at=1795987301 last_created_at=1795990840
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=28 rows=100 first_created_at=1795990841 last_created_at=1795994388
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 page=29 rows=63 first_created_at=1795994412 last_created_at=1795996744
+2026-11-30T01:02:00.000Z INFO  [export] page_size=100 finished pages=58 rows_exported=2863
+2026-11-30T01:02:00.000Z ERROR [reconcile] page_size=100 export has 2863 rows but orders table has 3000 (missing 137, 4.6%)
+2026-11-30T01:02:00.000Z WARN  [reconcile] page_size=100 first missing orders: id=2337@1795960802 id=2338@1795960802 id=2339@1795960802
+2026-11-30T01:03:00.000Z INFO  [export] page_size=200 finished pages=15 rows_exported=2863
+2026-11-30T01:03:00.000Z ERROR [reconcile] page_size=200 export has 2863 rows but orders table has 3000 (missing 137, 4.6%)
+2026-11-30T01:03:00.000Z WARN  [reconcile] page_size=200 first missing orders: id=2337@1795960802 id=2338@1795960802 id=2339@1795960802
+2026-11-30T01:04:00.000Z INFO  [export] page_size=500 finished pages=6 rows_exported=2976
+2026-11-30T01:04:00.000Z ERROR [reconcile] page_size=500 export has 2976 rows but orders table has 3000 (missing 24, 0.8%)
+2026-11-30T01:04:00.000Z WARN  [reconcile] page_size=500 first missing orders: id=2437@1795960806 id=2438@1795960806 id=2439@1795960806
